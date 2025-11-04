@@ -22,6 +22,8 @@ sap.ui.define([
 
 			// build filter array
 			var aFilter = [];
+			console.log(oEvent);
+			
 			var sQuery = oEvent.getParameter("query");
 			if (sQuery) {
 				aFilter.push(new Filter("ProductName", FilterOperator.Contains, sQuery));
